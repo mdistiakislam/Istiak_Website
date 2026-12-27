@@ -1,20 +1,7 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Md Istiak Islam Portfolio
 
-# Run and deploy your AI Studio app
+Personal portfolio website of Md Istiak Islam, IT Support Specialist at JBDIT in Rajshahi, Bangladesh.
 
-This contains everything you need to run your app locally.
+Live website: https://istiakislam.pro.bd
 
-View your app in AI Studio: https://ai.studio/apps/69785da9-b28b-4543-b50d-bb501bd457c6
-
-## Run Locally
-
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+The site also presents Hello Istiak and practical everyday tools built through research, practice and AI assisted coding.

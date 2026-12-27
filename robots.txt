@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://istiakislam.pro.bd/sitemap.xml
